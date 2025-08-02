@@ -1,0 +1,31 @@
+.counter-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(208, 130, 36);
+  padding: 10px 20px;
+  border-radius: 16px;
+  width: fit-content;
+  margin: 40px auto;
+}
+
+.btn {
+  background-color: rgb(255, 219, 219);
+  border: none;
+  padding: 20px;
+  font-size: 24px;
+  border-radius: 16px;
+  margin: 0 10px;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+}
+
+.count {
+  color: rgb(110, 6, 6);
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0 15px;
+  width: 40px;
+  text-align: center;
+}
